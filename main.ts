@@ -14,7 +14,7 @@ const RECIPE = `One Pound, One Perfect Banana Cake
 
 Five ingredients, 1 lb (454 g) each: plain flour, soft unsalted butter, caster sugar, eggs (9 large) and very ripe bananas, mashed. Plus 2 tsp baking powder, 1 tsp vanilla, a pinch of salt.
 
-1. Heat oven to 180°C (350°F); butter and line a 23 cm tin.
+1. Heat oven to 180°C (350°F); butter and line a 23 cm round tin.
 2. Beat butter and sugar 4–5 minutes until pale and fluffy.
 3. Beat in the eggs one at a time, then the vanilla.
 4. Stir in the banana, then fold in flour, baking powder and salt until just combined.
